@@ -69,6 +69,7 @@ var (
 
 	metalavaVmFlags = []string{
 		"-J-XX:ReservedCodeCacheSize=128m",
+		"-J-Xmx6114m",
 	}
 
 	MetalavaVmFlags = strings.Join(metalavaVmFlags, " ")
