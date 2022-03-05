@@ -224,6 +224,10 @@ org.derpfest.*
 # NT adds
 com\.nothing
 com\.nothing\..*
+
+# NV adds
+com\.nvidia
+com\.nvidia\..*
 # QC adds
 com.qualcomm.qti
 com.quicinc.tcmiface
