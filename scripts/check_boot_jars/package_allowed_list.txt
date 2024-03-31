@@ -220,6 +220,10 @@ vendor\.mediatek\..*
 
 # DerpFest adds
 org.derpfest.*
+
+# NT adds
+com\.nothing
+com\.nothing\..*
 # QC adds
 com.qualcomm.qti
 com.quicinc.tcmiface
