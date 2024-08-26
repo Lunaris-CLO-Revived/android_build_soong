@@ -206,6 +206,9 @@ org\.chromium\.arc\..*
 # Lineage adds
 lineageos\.platform
 org\.lineageos\.platform\.internal
+
+# LMODroid adds
+com\.libremobileos\..*
 # QC adds
 com.qualcomm.qti
 com.quicinc.tcmiface
