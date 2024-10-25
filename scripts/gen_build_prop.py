@@ -271,6 +271,7 @@ def generate_build_info(args):
     print(f"ro.build.thumbprint={config['BuildThumbprint']}")
 
   print(f"ro.aospa.device={config['AospaDevice']}")
+  print(f"ro.lunaris.device={config['AospaDevice']}")
   print(f"ro.aospa.version={config['AospaDisplayVersion']}")
   print(f"ro.aospa.version.major={config['AospaMajorVersion']}")
   print(f"ro.aospa.version.minor={config['AospaMinorVersion']}")
