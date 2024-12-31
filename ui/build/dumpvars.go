@@ -182,6 +182,9 @@ func dumpMakeVars(ctx Context, config Config, goals, vars []string, tmpDir strin
 var BannerVars = []string{
 	"PLATFORM_VERSION_CODENAME",
 	"PLATFORM_VERSION",
+	"LUNARIS_VERSION",
+	"LUNARIS_BUILD_TYPE",
+	"LUNARIS_BUILD_VARIANT",
 	"PRODUCT_SOURCE_ROOT_DIRS",
 	"AOSPA_VERSION",
 	"TARGET_PRODUCT",
@@ -206,7 +209,16 @@ var BannerVars = []string{
 func Banner(config Config, make_vars map[string]string) string {
 	b := &bytes.Buffer{}
 
-	fmt.Fprintln(b, "============================================")
+	fmt.Fprintln(b, "==============================================================================")
+	fmt.Fprintln(b, "")
+	fmt.Fprintln(b, "  ██╗     ██╗   ██╗███╗   ██╗ █████╗ ██████╗ ██╗███████╗     ██████╗ ███████╗ ")
+	fmt.Fprintln(b, "  ██║     ██║   ██║████╗  ██║██╔══██╗██╔══██╗██║██╔════╝    ██╔═══██╗██╔════╝ ")
+	fmt.Fprintln(b, "  ██║     ██║   ██║██╔██╗ ██║███████║██████╔╝██║███████╗    ██║   ██║███████╗ ")
+	fmt.Fprintln(b, "  ██║     ██║   ██║██║╚██╗██║██╔══██║██╔══██╗██║╚════██║    ██║   ██║╚════██║ ")
+	fmt.Fprintln(b, "  ███████╗╚██████╔╝██║ ╚████║██║  ██║██║  ██║██║███████║    ╚██████╔╝███████║ ")
+	fmt.Fprintln(b, "  ╚══════╝ ╚═════╝ ╚═╝  ╚═══╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝╚══════╝     ╚═════╝ ╚══════  ")
+	fmt.Fprintln(b, "")
+	fmt.Fprintln(b, "==============================================================================")
 	for _, name := range BannerVars {
 		if make_vars[name] != "" {
 			fmt.Fprintf(b, "%s=%s\n", name, make_vars[name])
@@ -244,7 +256,7 @@ func Banner(config Config, make_vars map[string]string) string {
 		fmt.Fprintf(b, "SOONG_PARTIAL_ANALYSIS=%s\n", config.partialAnalysisTargets)
 	}
 
-	fmt.Fprint(b, "============================================")
+	fmt.Fprint(b, "==============================================================================")
 
 	return b.String()
 }
