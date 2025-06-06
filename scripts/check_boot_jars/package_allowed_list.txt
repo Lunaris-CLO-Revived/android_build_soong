@@ -217,6 +217,9 @@ mediatek
 mediatek\..*
 vendor\.mediatek
 vendor\.mediatek\..*
+
+# DerpFest adds
+org.derpfest.*
 # QC adds
 com.qualcomm.qti
 com.quicinc.tcmiface
