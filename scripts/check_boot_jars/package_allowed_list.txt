@@ -249,6 +249,10 @@ qcom.fmradio
 org\.ifaa\.android\.manager.*
 
 ###################################################
+# Camera Extensions
+com.camera.camera2.extensions.*
+
+###################################################
 # Packages used for wear-sdk in Wear OS
 com\.google\.wear
 com\.google\.wear\..*
