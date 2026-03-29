@@ -209,6 +209,14 @@ org\.lineageos\.platform\.internal
 
 # LMODroid adds
 com\.libremobileos\..*
+
+# MTK adds
+com\.mediatek
+com\.mediatek\..*
+mediatek
+mediatek\..*
+vendor\.mediatek
+vendor\.mediatek\..*
 # QC adds
 com.qualcomm.qti
 com.quicinc.tcmiface
