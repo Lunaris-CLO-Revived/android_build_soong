@@ -339,7 +339,7 @@ def append_additional_system_props(args):
   props.append("ro.actionable_compatible_property.enabled=true")
 
   # Enable core platform API violation warnings on userdebug and eng builds.
-  if not config["ProductNotDebuggableInUserdebug"]:
+  if config["BuildVariant"] != "user" and not config["ProductNotDebuggableInUserdebug"]:
     props.append("persist.debug.dalvik.vm.core_platform_api_policy=just-warn")
 
   # Define ro.sanitize.<name> properties for all global sanitizers.
